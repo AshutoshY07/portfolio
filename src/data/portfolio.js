@@ -46,10 +46,10 @@ export const portfolio = {
   },
 
   contact: {
-    email: 'your.email@example.com', // Replace with your actual email address
+    email: 'Ashutoshy917@gmail.com', // Replace with your actual email address
     github: 'https://github.com/AshutoshY07',
-    linkedin: '', // Add your LinkedIn profile URL
-    tryhackme: '', // Add your TryHackMe profile URL
+    linkedin: 'https://www.linkedin.com/in/ashutosh-yadav-15a0662b3/', // Add your LinkedIn profile URL
+    tryhackme: 'https://tryhackme.com/p/DarkSecOps', // Add your TryHackMe profile URL
     closingLine:
       "Interested in cybersecurity, technology and building meaningful solutions. Let's connect.",
   },
