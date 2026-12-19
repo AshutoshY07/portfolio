@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cursor-x: 50%;
+  --cursor-y: 18%;
+}
+
+body {
+  background:
+    radial-gradient(circle at 14% 8%, rgba(57, 139, 255, 0.13) 0%, transparent 36%),
+    radial-gradient(circle at 86% 18%, rgba(72, 217, 245, 0.09) 0%, transparent 34%),
+    linear-gradient(180deg, #080D19 0%, #0B1220 45%, #080D19 100%);
+  overflow-x: hidden;
+}
+
+.tech-grid {
+  background-image:
+    linear-gradient(rgba(243, 246, 252, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(243, 246, 252, 0.03) 1px, transparent 1px);
+  background-size: 54px 54px;
+  mask-image: radial-gradient(ellipse 90% 60% at 50% 15%, black 22%, transparent 82%);
+  -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 15%, black 22%, transparent 82%);
+  animation: gridDrift 32s linear infinite;
+}
+
+@keyframes gridDrift {
+  0% { background-position: 0 0; }
+  100% { background-position: 54px 54px; }
+}
+
+.liquid-glass {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.055) 0%, rgba(11, 18, 32, 0.64) 100%);
+  backdrop-filter: blur(22px) saturate(145%);
+  -webkit-backdrop-filter: blur(22px) saturate(145%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow:
+    0 20px 50px -22px rgba(0, 0, 0, 0.78),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.14);
+}
+
+.liquid-glass-nav {
+  background: rgba(8, 13, 25, 0.74);
+  backdrop-filter: blur(20px) saturate(165%);
+  -webkit-backdrop-filter: blur(20px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.085);
+}
+
+.tilt-card {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+}
+
+.tilt-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    360px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(72, 217, 245, 0.13),
+    rgba(57, 139, 255, 0.055) 42%,
+    transparent 75%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.tilt-card:hover::before { opacity: 1; }
+.tilt-card:hover {
+  border-color: rgba(72, 217, 245, 0.28);
+  box-shadow: 0 26px 55px -18px rgba(0, 0, 0, 0.85), 0 0 32px -14px rgba(57, 139, 255, 0.28);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #398BFF 0%, #2563EB 100%);
+  box-shadow: 0 8px 24px -6px rgba(57, 139, 255, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.btn-glass {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-glass:hover {
+  transform: translateY(-2px);
+  background: rgba(57, 139, 255, 0.12);
+  border-color: rgba(72, 217, 245, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-grid { animation: none !important; }
+  * { scroll-behavior: auto !important; }
+}
