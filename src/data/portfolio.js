@@ -322,8 +322,10 @@ export const portfolio = {
   },
 
   languages: [
-    { name: 'English', proficiency: 'Editable in src/data/portfolio.js' },
-    { name: 'Hindi', proficiency: 'Editable in src/data/portfolio.js' },
-    { name: 'Gujarati', proficiency: 'Editable in src/data/portfolio.js' },
+    { name: 'English', proficiency:  },
+    { name: 'Hindi', proficiency:  },
+    { name: 'Punjabi', proficiency: },
+    { name: 'Haryanvi', proficiency: },
+    { name: 'Gujarati', proficiency: },
   ],
 };
