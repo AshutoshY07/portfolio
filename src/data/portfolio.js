@@ -23,7 +23,16 @@ export const portfolio = {
     // Place your headshot in public/assets/profile/ and update photoPath below (e.g. '/assets/profile/ashutosh.jpg')
     photoPath: '/assets/profile/Ashutosh.png',
     // Place your resume PDF in public/assets/resume/ and update resumePath below
-    resumePath: '/assets/resume/Ashutosh_Yadav_Resume.pdf',
+    resumes: [
+      {
+        label: 'Cybersecurity Resume',
+        path: '/assets/resume/Ashutosh_Yadav_Cyber_complete_Resume.pdf',
+      },
+      {
+        label: 'Software Dev Resume',
+        path: '/assets/resume/Ashutosh_Yadav_Software_Resume_v1.pdf',
+      },
+    ],
     interests: [
       'Cybersecurity',
       'Vulnerability Assessment & Penetration Testing',
@@ -39,8 +48,8 @@ export const portfolio = {
   contact: {
     email: 'your.email@example.com', // Replace with your actual email address
     github: 'https://github.com/AshutoshY07',
-    linkedin: 'https://www.linkedin.com/in/ashutosh-yadav-15a0662b3/', 
-    tryhackme: 'https://tryhackme.com/p/DarkSecOps', // Add your TryHackMe profile URL
+    linkedin: '', // Add your LinkedIn profile URL
+    tryhackme: '', // Add your TryHackMe profile URL
     closingLine:
       "Interested in cybersecurity, technology and building meaningful solutions. Let's connect.",
   },
@@ -145,7 +154,7 @@ export const portfolio = {
         'JavaScript',
         'Chart.js',
       ],
-      githubUrl: 'https://github.com/AshutoshY07/AI-Hazard-monioting',
+      githubUrl: 'https://github.com/AshutoshY07',
       hasInteractiveGrid: true,
       details: [
         'ESP32-based proposed sensor architecture incorporating DHT11 (temperature & humidity) and MQ-135 (air-quality/gas) monitoring.',
@@ -287,7 +296,7 @@ export const portfolio = {
     { title: 'Network Security Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: '' },
     { title: 'System & Server Security Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: '' },
     { title: 'Cloud Infrastructure & Security Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: '' },
-    { title: 'VAPT Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: 'https://lms.quickhealacademy.com/certificates/verification/exam?id=QH-0001-275992' },
+    { title: 'VAPT Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: '' },
     { title: 'Palo Alto Cybersecurity Fundamentals', issuer: 'Palo Alto Networks', category: 'Industry & Academic', imagePath: '', credentialUrl: '' },
     { title: 'Mastercard Cybersecurity Job Simulation', issuer: 'Forage', category: 'Industry & Academic', imagePath: '', credentialUrl: '' },
     { title: 'Introduction to Internet of Things (IoT)', issuer: 'NPTEL, IIT Kharagpur', category: 'Industry & Academic', imagePath: '', credentialUrl: '' },
