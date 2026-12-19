@@ -81,7 +81,7 @@ export const portfolio = {
       title: 'Cybersecurity',
       group: 'Security',
       icon: 'Shield',
-      level: 'Foundational',
+      level: 'Working Knowledge',
       skills: [
         'Network Security Fundamentals',
         'VAPT Fundamentals',
@@ -96,7 +96,7 @@ export const portfolio = {
       title: 'Networking',
       group: 'Security',
       icon: 'Network',
-      level: 'Foundational',
+      level: 'Intermediate',
       skills: ['TCP/IP', 'DNS', 'VPN', 'Networking Fundamentals'],
     },
     {
@@ -104,7 +104,7 @@ export const portfolio = {
       title: 'Operating Systems',
       group: 'Systems',
       icon: 'MonitorCog',
-      level: 'Familiar',
+      level: 'Proficient',
       skills: ['Windows', 'Linux'],
     },
     {
@@ -120,7 +120,7 @@ export const portfolio = {
       title: 'Cloud (AWS)',
       group: 'Systems',
       icon: 'Cloud',
-      level: 'Foundational',
+      level: 'Working Knowledge',
       skills: ['AWS Fundamentals', 'IAM', 'S3', 'VPC', 'Subnets'],
     },
     {
@@ -291,15 +291,20 @@ export const portfolio = {
   },
 
   certifications: [
-    { title: 'Certified Threat Hunter', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: '' },
-    { title: 'Cyber Security Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: '' },
-    { title: 'Network Security Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: '' },
-    { title: 'System & Server Security Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: '' },
-    { title: 'Cloud Infrastructure & Security Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: '' },
-    { title: 'VAPT Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: '' },
+    { title: 'Certified Threat Hunter', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: 'https://lms.quickhealacademy.com/certificates/verification?id=QH-0001-706077' },
+    { title: 'Cyber Security Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: 'https://lms.quickhealacademy.com/certificates/verification/exam?id=QH-0001-366338' },
+    { title: 'Network Security Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: 'https://lms.quickhealacademy.com/certificates/verification/exam?id=QH-0001-366789' },
+    { title: 'Malware Analysis and Reverse Engineering Certification', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: 'https://lms.quickhealacademy.com/certificates/verification/exam?id=QH-0001-738753' },
+    { title: 'Digital Forensics Investigator Examination certificate', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: 'https://lms.quickhealacademy.com/certificates/verification/exam?id=QH-0001-024563' },
+    { title: 'System & Server Security Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: 'https://lms.quickhealacademy.com/certificates/verification/exam?id=QH-0001-367373' },
+    { title: 'Mobile Application Penetration Testing Certification Examination Certificate', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: 'https://lms.quickhealacademy.com/certificates/verification/exam?id=QH-0001-359093' },
+    { title: 'Cloud Infrastructure & Security Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: 'https://lms.quickhealacademy.com/certificates/verification/exam?id=QH-0001-457525' },
+    { title: 'VAPT Analyst', issuer: 'Quick Heal', category: 'Quick Heal', imagePath: '', credentialUrl: 'https://lms.quickhealacademy.com/certificates/verification/exam?id=QH-0001-275992' },
     { title: 'Palo Alto Cybersecurity Fundamentals', issuer: 'Palo Alto Networks', category: 'Industry & Academic', imagePath: '', credentialUrl: '' },
-    { title: 'Mastercard Cybersecurity Job Simulation', issuer: 'Forage', category: 'Industry & Academic', imagePath: '', credentialUrl: '' },
-    { title: 'Introduction to Internet of Things (IoT)', issuer: 'NPTEL, IIT Kharagpur', category: 'Industry & Academic', imagePath: '', credentialUrl: '' },
+    { title: 'Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate', issuer: 'Oracle', category: 'Industry & Academic', imagePath: '', credentialUrl: 'https://catalog-education.oracle.com/ords/certview/sharebadge?id=639EA23606E071463A75EDFE7F603A4BE478BC85979E38FA25DD9AF7B619BED2' },
+    { title: 'Mastercard Cybersecurity Job Simulation', issuer: 'Forage', category: 'Industry & Academic', imagePath: '', credentialUrl: 'https://www.theforage.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_6a3013f49c39ef9820fa58a7_1781537516544_completion_certificate.pdf' },
+    { title: 'Introduction to Internet of Things (IoT)', issuer: 'NPTEL, IIT Kharagpur', category: 'Industry & Academic', imagePath: '', credentialUrl: 'https://beta.nptel.ac.in/verify/NOC-SZEZ-3KCS-FWZEX' },
+    { title: 'Deloitte Australia Cyber Job Simulation', issuer: 'Forage', category: 'Industry & Academic', imagePath: '', credentialUrl: 'https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_6a3013f49c39ef9820fa58a7_1781535956606_completion_certificate.pdf' },
   ],
 
   interpersonalStrengths: {
