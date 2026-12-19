@@ -77,9 +77,17 @@ export default function App() {
                 <span>View Projects</span>
                 <Icons.ArrowUpRight className="w-4 h-4" />
               </a>
-              <a href={personal.resumePath} download className="btn-glass inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-medium text-offwhite">
-                <Icons.Download className="w-4 h-4 text-cyanaccent" />
-                <span>Download Resume</span>
+              <a {personal.resumes.map((resume) => (
+  <a
+    key={resume.path}
+    href={resume.path}
+    download
+    className="btn-glass inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-medium text-offwhite"
+  >
+    <Icons.Download className="w-4 h-4 text-cyanaccent" />
+    <span>{resume.label}</span>
+  </a>
+))}
               </a>
               <a href="#contact" className="btn-glass inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-medium text-offwhite">
                 <Icons.Mail className="w-4 h-4 text-electric" />
