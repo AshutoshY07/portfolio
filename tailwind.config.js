@@ -4,12 +4,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        midnight: '#080D19',
-        deepnavy: '#0B1220',
-        electric: '#398BFF',
-        cyanaccent: '#48D9F5',
-        offwhite: '#F3F6FC',
-        muted: '#8B9BB4',
+        midnight: '#101214',
+        deepnavy: '#0F2228',
+        slatebg: '#3C4D57',
+        electric: '#B58963',
+        cyanaccent: '#D8C3B4',
+        offwhite: '#EFE7E1',
+        muted: '#A19796',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
