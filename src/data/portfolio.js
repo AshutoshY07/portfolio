@@ -321,11 +321,11 @@ export const portfolio = {
     ],
   },
 
-  languages: [
-    { name: 'English', proficiency:  },
-    { name: 'Hindi', proficiency:  },
-    { name: 'Punjabi', proficiency: },
-    { name: 'Haryanvi', proficiency: },
-    { name: 'Gujarati', proficiency: },
+ languages: [
+    { name: 'English', proficiency: '' },
+    { name: 'Hindi', proficiency: '' },
+    { name: 'Punjabi', proficiency: '' },
+    { name: 'Haryanvi', proficiency: '' },
+    { name: 'Gujarati', proficiency: '' },
   ],
 };
