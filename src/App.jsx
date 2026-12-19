@@ -78,6 +78,8 @@ export default function App() {
                 <Icons.ArrowUpRight className="w-4 h-4" />
               </a>
               <a {personal.resumes.map((resume) => (
+  
+{personal.resumes.map((resume) => (
   <a
     key={resume.path}
     href={resume.path}
