@@ -21,7 +21,7 @@ export const portfolio = {
     graduationYear: '2027',
     status: 'Final-year B.Tech student (8th Semester)',
     // Place your headshot in public/assets/profile/ and update photoPath below (e.g. '/assets/profile/ashutosh.jpg')
-    photoPath: '/assets/profile/ashutosh.png',
+    photoPath: '/assets/profile/Ashutosh.png',
     // Place your resume PDF in public/assets/resume/ and update resumePath below
     resumePath: '/assets/resume/Ashutosh_Yadav_Resume.pdf',
     interests: [
